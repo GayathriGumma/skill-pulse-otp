@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Pulse | Verify Email</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="signup-card">
+            <h1>Skill Pulse</h1>
+            <p class="subtitle">Discover Future. Build Skills. Connect Talent.</p>
+
+            <h2>Verify Your Email</h2>
+            <p>Enter the 6-digit OTP sent to your email address.</p>
+
+            <form id="verifyForm">
+                <label for="otp">Enter OTP</label>
+                <input
+                    type="text"
+                    id="otp"
+                    placeholder="Enter 6-digit OTP"
+                    maxlength="6"
+                    inputmode="numeric"
+                    pattern="[0-9]{6}"
+                    required
+                >
+
+                <button type="submit" id="verifyBtn">
+                    Verify Email
+                </button>
+            </form>
+
+            <button type="button" id="resendBtn" style="margin-top: 12px;">
+                Resend OTP
+            </button>
+
+            <p id="message"></p>
+        </div>
+    </div>
+
+    <script src="verify.js"></script>
+</body>
+</html>
